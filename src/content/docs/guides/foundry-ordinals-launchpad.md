@@ -60,4 +60,6 @@ To distribute your Ordinals collection using Foundry, first have a complete, ver
 
 For larger collections (>1000 inscriptions), we recommend using a Unisat wallet for much faster transaction signing. Xverse only supports 25 PSBT's per batch, while Unisat supports 100 PSBT's per batch and processes much faster.
 
+You also may need to "refresh collection" for larger collections so that all inscriptions show up when signing transactions. Click the three dots to the right of the orange sign button to refresh collection, then proceed.
+
 Please also note that if you have inscriptions with varying UTXO sizes, minters will be able to see this before broadcasting their mint transaction.
