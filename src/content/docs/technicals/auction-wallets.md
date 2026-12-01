@@ -28,6 +28,12 @@ descriptor="tr($internal_key,{multi_a(2,$user_key,$cosigner_key),and_v(v:older(1
 bitcoin-cli deriveaddresses "$(bitcoin-cli getdescriptorinfo "$descriptor" | jq -r .descriptor)"
 ```
 
+ORD.NET’s mainnet auction cosigner uses this account xpub. Its `/0/0` child, encoded as an x-only public key, is `cosigner_key` above.
+
+```text
+[a3db2583/86'/0'/0']xpub6Bgik7q2aBkDVu7Y7oUGej2NLxknN5XACAdsL2Mzz7uPSWQoKnZuDf1vjcuhTz8ugRFxpUEVTxmG8E4cKfc1y5HTiprZKNUPKwraJtgnBEy
+```
+
 The descriptor commits to two tapscript leaves (version `0xc0`). Each key below is a 32-byte x-only public key.
 
 ```text
