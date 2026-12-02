@@ -13,8 +13,8 @@ Set the shell variables `user_key` and `recovery_key` using the row for your wal
 
 | Original ordinals wallet | `user_key` | `recovery_key` |
 | --- | --- | --- |
-| Xverse or UniSat software, Taproot (`bc1p…`) | The 32-byte `witness_program` from `bitcoin-cli validateaddress <ordinals-address>`. This key already includes the Taproot tweak. | Same as `user_key` |
-| UniSat software, native SegWit (P2WPKH) | Export the compressed public key for your ordinals address and remove its `02` or `03` prefix. The address alone contains only a hash. | Same as `user_key` |
+| Xverse or Unisat, Taproot (`bc1p…`) | The 32-byte `witness_program` from `bitcoin-cli validateaddress <ordinals-address>`. This key already includes the Taproot tweak. | Same as `user_key` |
+| Unisat, native SegWit (P2WPKH) | Export the compressed public key for your ordinals address and remove its `02` or `03` prefix. The address alone contains only a hash. | Same as `user_key` |
 | Xverse with Ledger | Append `/0/0` to your Ledger account xpub at `m/86'/0'/n'`. Choose the account whose first BIP86 receive address matches your ordinals address. | Append `/2/0` to the same account xpub |
 
 ## Reconstruct the deposit address
